@@ -1,45 +1,40 @@
 {
-  "checked_at_utc": "2026-12-03T09:44:14.964565+00:00",
+  "checked_at_utc": "2026-12-03T12:19:48.652010+00:00",
   "source": "Binance spot aggregate trades",
   "note": "Completed UTC hourly windows; errors must not be used as CVD",
   "results": {
     "BTCUSDT": {
       "1h": {
-        "buy_volume": 2028.82584,
-        "sell_volume": 1563.53874,
-        "cvd": 465.2871,
-        "trade_count": 116722,
-        "start_utc": "2026-12-03T08:00:00+00:00",
-        "end_utc": "2026-12-03T09:00:00+00:00",
+        "buy_volume": 3020.83317,
+        "sell_volume": 3008.03929,
+        "cvd": 12.79388,
+        "trade_count": 208368,
+        "start_utc": "2026-12-03T11:00:00+00:00",
+        "end_utc": "2026-12-03T12:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 10181.79582,
-        "sell_volume": 9786.09835,
-        "cvd": 395.69747,
-        "trade_count": 683861,
-        "start_utc": "2026-12-03T05:00:00+00:00",
-        "end_utc": "2026-12-03T09:00:00+00:00",
-        "status": "ok"
+        "status": "error",
+        "error": "Trade safety limit exceeded"
       }
     },
     "ETHUSDT": {
       "1h": {
-        "buy_volume": 11793.89,
-        "sell_volume": 12849.0117,
-        "cvd": -1055.1217,
-        "trade_count": 58221,
-        "start_utc": "2026-12-03T08:00:00+00:00",
-        "end_utc": "2026-12-03T09:00:00+00:00",
+        "buy_volume": 20931.0184,
+        "sell_volume": 21828.2088,
+        "cvd": -897.1904,
+        "trade_count": 80470,
+        "start_utc": "2026-12-03T11:00:00+00:00",
+        "end_utc": "2026-12-03T12:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 87877.0458,
-        "sell_volume": 116895.2836,
-        "cvd": -29018.2378,
-        "trade_count": 427366,
-        "start_utc": "2026-12-03T05:00:00+00:00",
-        "end_utc": "2026-12-03T09:00:00+00:00",
+        "buy_volume": 115367.3217,
+        "sell_volume": 134010.7846,
+        "cvd": -18643.4629,
+        "trade_count": 477381,
+        "start_utc": "2026-12-03T08:00:00+00:00",
+        "end_utc": "2026-12-03T12:00:00+00:00",
         "status": "ok"
       }
     }
