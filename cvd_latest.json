@@ -1,45 +1,40 @@
 {
-  "checked_at_utc": "2026-12-04T22:53:54.832756+00:00",
+  "checked_at_utc": "2026-12-04T23:55:14.468576+00:00",
   "source": "Binance spot aggregate trades",
   "note": "Completed UTC hourly windows; errors must not be used as CVD",
   "results": {
     "BTCUSDT": {
       "1h": {
-        "buy_volume": 2548.33527,
-        "sell_volume": 2012.4809,
-        "cvd": 535.85437,
-        "trade_count": 179057,
-        "start_utc": "2026-12-04T21:00:00+00:00",
-        "end_utc": "2026-12-04T22:00:00+00:00",
+        "buy_volume": 4626.11673,
+        "sell_volume": 6976.6902,
+        "cvd": -2350.57347,
+        "trade_count": 397713,
+        "start_utc": "2026-12-04T22:00:00+00:00",
+        "end_utc": "2026-12-04T23:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 14275.49053,
-        "sell_volume": 14118.80738,
-        "cvd": 156.68315,
-        "trade_count": 923230,
-        "start_utc": "2026-12-04T18:00:00+00:00",
-        "end_utc": "2026-12-04T22:00:00+00:00",
-        "status": "ok"
+        "status": "error",
+        "error": "Trade safety limit exceeded"
       }
     },
     "ETHUSDT": {
       "1h": {
-        "buy_volume": 24212.478,
-        "sell_volume": 33376.0205,
-        "cvd": -9163.5425,
-        "trade_count": 101915,
-        "start_utc": "2026-12-04T21:00:00+00:00",
-        "end_utc": "2026-12-04T22:00:00+00:00",
+        "buy_volume": 54891.5791,
+        "sell_volume": 91709.8001,
+        "cvd": -36818.221,
+        "trade_count": 329633,
+        "start_utc": "2026-12-04T22:00:00+00:00",
+        "end_utc": "2026-12-04T23:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 119114.3532,
-        "sell_volume": 131619.6716,
-        "cvd": -12505.3184,
-        "trade_count": 437357,
-        "start_utc": "2026-12-04T18:00:00+00:00",
-        "end_utc": "2026-12-04T22:00:00+00:00",
+        "buy_volume": 141933.2911,
+        "sell_volume": 184613.7225,
+        "cvd": -42680.4314,
+        "trade_count": 650193,
+        "start_utc": "2026-12-04T19:00:00+00:00",
+        "end_utc": "2026-12-04T23:00:00+00:00",
         "status": "ok"
       }
     }
