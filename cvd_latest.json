@@ -1,45 +1,45 @@
 {
-  "checked_at_utc": "2026-12-25T02:23:07.875327+00:00",
+  "checked_at_utc": "2026-12-25T10:12:43.270569+00:00",
   "source": "Binance spot aggregate trades",
   "note": "Completed UTC hourly windows; errors must not be used as CVD",
   "results": {
     "BTCUSDT": {
       "1h": {
-        "buy_volume": 575.25357,
-        "sell_volume": 326.38121,
-        "cvd": 248.87236,
-        "trade_count": 49951,
-        "start_utc": "2026-12-25T01:00:00+00:00",
-        "end_utc": "2026-12-25T02:00:00+00:00",
+        "buy_volume": 1269.23658,
+        "sell_volume": 1287.50651,
+        "cvd": -18.26993,
+        "trade_count": 88051,
+        "start_utc": "2026-12-25T09:00:00+00:00",
+        "end_utc": "2026-12-25T10:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 2718.85866,
-        "sell_volume": 1950.08853,
-        "cvd": 768.77013,
-        "trade_count": 244993,
-        "start_utc": "2026-12-24T22:00:00+00:00",
-        "end_utc": "2026-12-25T02:00:00+00:00",
+        "buy_volume": 3797.95169,
+        "sell_volume": 3204.86728,
+        "cvd": 593.08441,
+        "trade_count": 286245,
+        "start_utc": "2026-12-25T06:00:00+00:00",
+        "end_utc": "2026-12-25T10:00:00+00:00",
         "status": "ok"
       }
     },
     "ETHUSDT": {
       "1h": {
-        "buy_volume": 4000.664,
-        "sell_volume": 3137.7896,
-        "cvd": 862.8744,
-        "trade_count": 19911,
-        "start_utc": "2026-12-25T01:00:00+00:00",
-        "end_utc": "2026-12-25T02:00:00+00:00",
+        "buy_volume": 16007.7956,
+        "sell_volume": 12965.7157,
+        "cvd": 3042.0799,
+        "trade_count": 36079,
+        "start_utc": "2026-12-25T09:00:00+00:00",
+        "end_utc": "2026-12-25T10:00:00+00:00",
         "status": "ok"
       },
       "4h": {
-        "buy_volume": 24126.3311,
-        "sell_volume": 23172.5804,
-        "cvd": 953.7507,
-        "trade_count": 102621,
-        "start_utc": "2026-12-24T22:00:00+00:00",
-        "end_utc": "2026-12-25T02:00:00+00:00",
+        "buy_volume": 51126.2113,
+        "sell_volume": 38393.3039,
+        "cvd": 12732.9074,
+        "trade_count": 141694,
+        "start_utc": "2026-12-25T06:00:00+00:00",
+        "end_utc": "2026-12-25T10:00:00+00:00",
         "status": "ok"
       }
     }
